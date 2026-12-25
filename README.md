@@ -21,10 +21,10 @@ A web application for tracking job applications. The backend is layered and vali
 
 ## Skills
 
-- **Languages:** Python, SQL
+- **Languages:** Python, SQL , JAVA
 - **Data:** pandas, data cleaning, data validation, reconciliation, dimensional modelling, query plans
-- **Databases:** SQLite
-- **Tools:** Git, GitHub, pytest
+- **Databases:** SQLite, MYSQL.
+- **Tools:** Git, GitHub, Claude, ChatGPT.
 
 ## Education
 
