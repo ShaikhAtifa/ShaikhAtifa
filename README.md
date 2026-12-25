@@ -1,6 +1,6 @@
 # Atifa T. Shaikh
-
-Final-year B.Tech student in Computer Science and Engineering at Vishwakarma Institute of Technology, Pune (CGPA 8.75/10). I'm interested in data engineering roles, particularly building pipelines that ingest, validate and reconcile real-world records.
+Hii!
+I'm Final-year B.Tech student in Computer Science and Engineering at Vishwakarma Institute of Technology, Pune. I'm interested in data roles, particularly building pipelines that ingest, validate and reconcile real-world records.
 
 ## Projects
 
